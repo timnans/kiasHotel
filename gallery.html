@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - KIAS Hotel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Lightbox -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+
+        .navbar { background: rgba(0,0,0,0.85); }
+
+        header {
+            height: 50vh;
+            background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+            position: relative;
+            color: white;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+        }
+
+        header .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        section { padding: 80px 0; }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .filter-btns button {
+            margin: 5px;
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">KIAS HOTEL</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+                <li class="nav-item"><a class="nav-link" href="amenities.html">Amenities</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                <li class="nav-item">
+                    <a class="nav-link btn btn-warning text-dark ms-3"
+                       href="https://wa.me/2348012345678?text=Hello%20I%20want%20to%20make%20a%20reservation"
+                       target="_blank">
+                       Book Now
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header class="d-flex align-items-center text-center">
+    <div class="container content">
+        <h1 class="display-4 fw-bold">Gallery</h1>
+        <p class="lead">Explore our spaces and experiences</p>
+    </div>
+</header>
+
+<!-- FILTER BUTTONS -->
+<section>
+    <div class="container text-center filter-btns">
+        <button class="btn btn-dark" onclick="filterSelection('all')">All</button>
+        <button class="btn btn-outline-dark" onclick="filterSelection('rooms')">Rooms</button>
+        <button class="btn btn-outline-dark" onclick="filterSelection('amenities')">Amenities</button>
+        <button class="btn btn-outline-dark" onclick="filterSelection('exterior')">Exterior</button>
+    </div>
+</section>
+
+<!-- GALLERY GRID -->
+<section class="gallery">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- ROOMS -->
+            <div class="col-md-4 filter rooms">
+                <a href="https://images.unsplash.com/photo-1566665797739-1674de7a421a" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a" class="rounded">
+                </a>
+            </div>
+
+            <div class="col-md-4 filter rooms">
+                <a href="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" class="rounded">
+                </a>
+            </div>
+
+            <!-- AMENITIES -->
+            <div class="col-md-4 filter amenities">
+                <a href="https://images.unsplash.com/photo-1560185127-6ed189bf02f4" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4" class="rounded">
+                </a>
+            </div>
+
+            <div class="col-md-4 filter amenities">
+                <a href="https://images.unsplash.com/photo-1555992336-03a23c6e91b5" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1555992336-03a23c6e91b5" class="rounded">
+                </a>
+            </div>
+
+            <!-- EXTERIOR -->
+            <div class="col-md-4 filter exterior">
+                <a href="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4" class="rounded">
+                </a>
+            </div>
+
+            <div class="col-md-4 filter exterior">
+                <a href="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" data-lightbox="gallery">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" class="rounded">
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-dark text-white text-center py-5">
+    <div class="container">
+        <h2>Like what you see?</h2>
+        <a href="https://wa.me/2348012345678?text=Hello%20I%20want%20to%20book%20a%20room"
+           class="btn btn-warning mt-3" target="_blank">
+           Book Now
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <div class="container">
+        <p>&copy; 2026 KIAS Hotel. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox.min.js"></script>
+
+<script>
+function filterSelection(category) {
+    let items = document.getElementsByClassName("filter");
+
+    for (let i = 0; i < items.length; i++) {
+        items[i].style.display = "none";
+
+        if (category === "all" || items[i].classList.contains(category)) {
+            items[i].style.display = "block";
+        }
+    }
+}
+
+// Show all by default
+filterSelection("all");
+</script>
+
+</body>
+</html>

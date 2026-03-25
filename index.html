@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotel</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+            position: relative;
+            color: white;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: rgba(0,0,0,0.6);
+        }
+
+        /* SECTION SPACING */
+        section {
+            padding: 80px 0;
+        }
+
+        /* ROOMS */
+        .room-card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* CTA */
+        .cta {
+            background: #000;
+            color: white;
+            padding: 60px 0;
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">KIAS HOTEL</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+                <li class="nav-item"><a class="nav-link" href="amenities.html">Amenities</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a href="https://wa.me/2348012345678?text=Hello%20I%20want%20to%20book%20the%20Deluxe%20Room%20at%20Crispan%20Hotel"
+   class="btn btn-dark" target="_blank">
+   Book Now
+</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero d-flex align-items-center text-center">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <h1 class="display-3 fw-bold">Experience Luxury & Comfort</h1>
+        <p class="lead">A world-class stay tailored just for you</p>
+        <a href="https://wa.me/2348012345678?text=Hello%20I%20want%20to%20book%20the%20Deluxe%20Room%20at%20Crispan%20Hotel"
+   class="btn btn-warning btn-lg mt-3" target="_blank">
+   Book Your Stay
+</a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section>
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">Welcome to KIAS Hotel</h2>
+        <p class="text-muted">
+            Enjoy world-class hospitality, premium rooms, and unforgettable experiences.
+            Whether you're traveling for business or leisure, we provide comfort, elegance, and exceptional service.
+        </p>
+    </div>
+</section>
+
+<!-- ROOMS -->
+<section class="bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Our Rooms</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card room-card">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Deluxe Room</h5>
+                        <p class="card-text">Elegant comfort with modern amenities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card room-card">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Executive Suite</h5>
+                        <p class="card-text">Spacious luxury for business and relaxation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card room-card">
+                    <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Presidential Suite</h5>
+                        <p class="card-text">Ultimate luxury experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- AMENITIES -->
+<section>
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5">Amenities</h2>
+
+        <div class="row">
+            <div class="col-md-3">🏊 Swimming Pool</div>
+            <div class="col-md-3">🍽 Restaurant</div>
+            <div class="col-md-3">💪 Gym</div>
+            <div class="col-md-3">🧖 Spa</div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta text-center">
+    <div class="container">
+        <h2 class="fw-bold">Ready for a memorable stay?</h2>
+        <a href="https://wa.me/2348012345678?text=Hello%20I%20want%20to%20book%20the%20Deluxe%20Room%20at%20Crispan%20Hotel"
+   class="btn btn-dark" target="_blank">
+   Book Now
+</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <div class="container">
+        <p>&copy; 2026 KIAS Hotel. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
